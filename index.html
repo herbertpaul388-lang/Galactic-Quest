@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galactic Quest - Cosmic Casino Demo Games Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Age Verification Modal -->
+    <div id="ageVerificationModal" class="age-modal">
+        <div class="age-modal-content">
+            <div class="age-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+            </div>
+            
+            <h2>Age Verification Required</h2>
+            
+            <div class="warning-box">
+                <div class="warning-content">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+                        <path d="M12 9v4"/>
+                        <path d="m12 17 .01 0"/>
+                    </svg>
+                    <div>
+                        <p><strong>18+ Only - Age Verification Required</strong></p>
+                        <p>You must be 18 years or older to access this social casino platform.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="age-description">
+                This website contains social casino games for entertainment purposes only. 
+                No real money gambling occurs on this platform.
+            </p>
+
+            <div class="age-buttons">
+                <button id="verifyAge" class="btn-verify">I am 18+ years old - Enter Site</button>
+                <button id="rejectAge" class="btn-reject">I am under 18 - Exit</button>
+            </div>
+
+            <div class="age-disclaimer">
+                <p>By entering, you confirm you are of legal age and agree to our responsible gaming policies. 
+                If you have gambling problems, please seek help from qualified organizations.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Star Field Background -->
+    <div class="star-field">
+        <div class="stars"></div>
+        <div class="large-stars"></div>
+        <div class="particles"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                            <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                            <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/>
+                            <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/>
+                        </svg>
+                    </div>
+                    <h1>Galactic Quest</h1>
+                </div>
+
+                <nav class="nav desktop-nav">
+                    <a href="#home">Home</a>
+                    <a href="#games">Games</a>
+                    <a href="#about">About</a>
+                    <a href="#featured">Featured</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav class="mobile-nav" id="mobileNav">
+                <a href="#home">Home</a>
+                <a href="#games">Games</a>
+                <a href="#about">About</a>
+                <a href="#featured">Featured</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Welcome to Galactic Quest</h1>
+                    <p class="hero-description">
+                        Embark on an epic cosmic journey through the universe's most exciting social casino games. 
+                        Experience the thrill of the galaxy from the comfort of your home!
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#games" class="btn btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                                <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+                            </svg>
+                            Start Your Quest
+                        </a>
+                        <a href="#about" class="btn btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Galactic Quest</h2>
+                    <p>Your premier destination for social casino gaming entertainment</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="m22 21-3-3m0 0a5 5 0 1 0-7-7 5 5 0 0 0 7 7z"/>
+                            </svg>
+                        </div>
+                        <h3>Social Gaming</h3>
+                        <p>Join our community of cosmic adventurers in a safe, social casino environment designed purely for entertainment.</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <h3>Safe & Secure</h3>
+                        <p>100% free-to-play demo games. No real money involved, no deposits required. Just pure entertainment and fun!</p>
+                    </div>
+
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/>
+                            </svg>
+                        </div>
+                        <h3>Premium Quality</h3>
+                        <p>Experience top-tier games from industry-leading developers with stunning graphics and immersive gameplay.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="games">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Cosmic Game Collection</h2>
+                    <p>Explore our handpicked selection of premium demo games from across the galaxy</p>
+                </div>
+
+                <div class="games-grid" id="gamesGrid">
+                    <!-- Games will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section id="featured" class="featured">
+            <div class="container">
+                <div class="featured-content">
+                    <div class="featured-header">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                        <h2>Featured This Week</h2>
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="featured-highlight">
+                        <h3>🎮 New Cosmic Adventures Await!</h3>
+                        <p>This week we're featuring our most popular space-themed slots! Experience the thrill of 
+                        <span class="highlight">Starlight</span> and discover why it's become 
+                        a favorite among cosmic adventurers worldwide.</p>
+                        <div class="featured-tags">
+                            <span>🌟 Free Spins Galore</span>
+                            <span>🚀 Cosmic Multipliers</span>
+                            <span>⭐ Stellar Graphics</span>
+                        </div>
+                    </div>
+
+                    <div class="featured-info">
+                        <div class="info-card">
+                            <div class="info-header">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13,2 3,14 12,14 11,22 21,10 12,10"/>
+                                </svg>
+                                <span>Latest Updates</span>
+                            </div>
+                            <p>Enhanced mobile gameplay experience with smoother animations and faster loading times.</p>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-header">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                                </svg>
+                                <span>Player Favorites</span>
+                            </div>
+                            <p>Based on play time and user feedback, these games are currently the most loved by our community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>Galactic Quest</h3>
+                    <p>Your premier destination for social casino gaming entertainment. 
+                    Experience the thrill of Vegas from the comfort of your home.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                                <path d="m16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>support@galacticquest.demo</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>+1-800-COSMIC-1</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Virtual Galaxy, Space Station 1</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="#games">Games</a>
+                        <a href="#about">About Us</a>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Responsible Gaming</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="responsible-gaming-title">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        Responsible Gaming
+                    </h4>
+                    <div class="responsible-links">
+                        <p>18+ Only</p>
+                        <p>Play Responsibly</p>
+                        <p><a href="https://www.gamcare.org.uk" target="_blank" rel="noopener noreferrer">GamCare.org.uk</a></p>
+                        <p><a href="https://www.gamblingtherapy.org" target="_blank" rel="noopener noreferrer">GamblingTherapy.org</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-disclaimers">
+                <div class="disclaimer-box">
+                    <div class="disclaimer-header">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+                            <path d="M12 9v4"/>
+                            <path d="m12 17 .01 0"/>
+                        </svg>
+                        <h5>Important Disclaimers</h5>
+                    </div>
+                    <div class="disclaimer-content">
+                        <p><strong>Entertainment Only:</strong> These games are for entertainment purposes only. 
+                        No real money gambling occurs on this platform. No real money can be won.</p>
+                        <p><strong>Age Restriction:</strong> You must be 18 years or older to access this website. 
+                        This site is intended for adults only.</p>
+                        <p><strong>UK Responsible Gambling:</strong> If you're concerned about your gambling, 
+                        visit <a href="https://www.gamcare.org.uk" target="_blank" rel="noopener noreferrer">GamCare</a> 
+                        or call the National Gambling Helpline on 0808 8020 133.</p>
+                        <p><strong>Social Casino:</strong> This is a social casino platform providing demo games only. 
+                        Success in social casino gaming does not reward real money prizes nor guarantee success in real money gambling.</p>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <p>© 2024 Galactic Quest. All rights reserved. | 
+                    Demo games provided by third-party developers for entertainment purposes only.</p>
+                    <p>This website is compliant with social casino advertising regulations and Google Ads policies.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Game Modal -->
+    <div id="gameModal" class="game-modal">
+        <div class="game-modal-content">
+            <div class="game-modal-header">
+                <div class="game-modal-info">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/>
+                    </svg>
+                    <h2 id="gameModalTitle">Game Title</h2>
+                    <span class="demo-badge">Demo Mode</span>
+                </div>
+                <button id="closeGameModal" class="close-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="m18 6-12 12"/>
+                        <path d="m6 6 12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="game-modal-body">
+                <iframe id="gameFrame" src="" title="Game"></iframe>
+                <div class="game-loading">
+                    <div class="loading-spinner"></div>
+                    <p class="loading-title">Loading <span id="loadingGameName">Game</span>...</p>
+                    <p class="loading-subtitle">Please wait while the game loads</p>
+                </div>
+            </div>
+            <div class="game-modal-footer">
+                <div class="footer-warning">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="m9 12 2 2 4-4"/>
+                    </svg>
+                    <span>Demo mode only - No real money involved</span>
+                </div>
+                <div class="footer-hint">Press ESC to close</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
